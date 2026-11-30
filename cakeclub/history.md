@@ -1,6 +1,9 @@
 {: .table .table-striped}
 | Date       | Cake bringer          | The cake            |
 | ---------- | --------------------- | ------------------- |
+| 24.11.2026 | Arthur Zimek          | |
+| 17.11.2026 | Giacomo Cappiello     | |
+| 03.11.2026 | Diana Uy-Tuazon       | |
 | 27.10.2026 | Siddharth Bhaskar     | |
 | 20.10.2026 | Lars Rohwedder        | Kardemom Snurre     |
 | 13.10.2026 | **Break from Cake**   | |
