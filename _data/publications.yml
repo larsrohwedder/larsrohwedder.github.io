@@ -11,7 +11,7 @@
 
 - authors: "Chandra Chekuri, Lars Rohwedder, Neta Singer, Jan Vondrák, Rico Zenklusen"
   title: "Submodular Maximization over Bipartite Perfect Matchings and Matroid Intersection Bases"
-  conference: "preprint"
+  conference: "ITCS'27"
   preprint: "https://arxiv.org/abs/2609.21696"
   
 - authors: "Friedrich Eisenbrand, Samuel Fiorini, Lars Rohwedder, Jiaye Wei"
