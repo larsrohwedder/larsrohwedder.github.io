@@ -1,7 +1,7 @@
 {: .table .table-striped}
 | Date       | Cake bringer          | The cake            |
 | ---------- | --------------------- | ------------------- |
-| 24.11.2026 | Arthur Zimek          | |
+| 24.11.2026 | Kim Skak Larsen       | |
 | 17.11.2026 | Giacomo Cappiello     | |
 | 03.11.2026 | Diana Uy-Tuazon       | |
 | 27.10.2026 | Siddharth Bhaskar     | |
