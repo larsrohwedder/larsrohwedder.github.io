@@ -1,6 +1,4 @@
 {: .table .table-striped}
 | Date       | Cake bringer          |
 | ---------- | --------------------- |
-| 03.11.2026 | Diana Uy-Tuazon       |
-| ...        | ...                   |
-| 17.11.2026 | Giacomo Cappiello     |
+| 01.12.2026 | Arthur Zimek          |
